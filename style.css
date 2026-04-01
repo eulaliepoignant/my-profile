@@ -1,0 +1,122 @@
+/* Colors and fonts */
+body {
+  background-color: #f4f7fb;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+}
+
+h1 {
+  color: #1d4ed8;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #2563eb;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #2563eb;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: #1e40af;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.profile-picture {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid #dbeafe;
+}
+
+.btn-blue {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.btn-blue:hover {
+  background-color: #1d4ed8;
+  color: white;
+}
+
+.social-links {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.social-links li {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+.social-links a {
+  font-size: 28px;
+  color: #2563eb;
+}
+
+.social-links a:hover {
+  color: #1d4ed8;
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+  .container {
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .profile-picture {
+    width: 140px;
+    height: 140px;
+  }
+}
